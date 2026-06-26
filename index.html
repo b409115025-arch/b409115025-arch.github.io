@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>李芷涵 Joanna | 個人電子名片</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="logo">李芷涵 Joanna</div>
+      <div class="controls">
+        <button id="themeToggle" aria-label="切換主題">暗/亮</button>
+        <button id="langToggle" aria-label="切換語言">EN / 中文</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section" id="hero">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="eyebrow">籃球愛好者 • 藍色控 • 音樂靈魂</p>
+          <h1 class="hero-title" data-i18n="heroTitle">李芷涵 Joanna</h1>
+          <p class="hero-subtitle" data-i18n="heroSubtitle">生日 1/25，擅長用藍色美學與節奏感設計，最愛 Taylor Swift 的旋律與籃球場上的自由感。</p>
+          <div class="hero-actions">
+            <a class="cta" href="#about" data-i18n="viewStory">探索我的故事</a>
+            <a class="secondary" href="#contact" data-i18n="contactMe">立即聯絡</a>
+          </div>
+          <p class="hero-hashtags" data-i18n="heroTags">#海洋風 #籃球人生 #探索日記 #Snoopy迷</p>
+          <p class="hero-mascot" data-i18n="heroMascot">可愛長頭髮八字瀏海戴眼鏡女生，熱愛打籃球，充滿童趣與藍色夢想。</p>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="hero-illustration">
+              <img src="assets/joanna-portrait.svg" alt="Joanna portrait" class="hero-image" />
+            </div>
+                <defs>
+                  <linearGradient id="handBg" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#e6f8ff" />
+                    <stop offset="100%" stop-color="#4a8fe6" />
+                  </linearGradient>
+                </defs>
+                <rect width="360" height="480" rx="32" fill="url(#handBg)" />
+                <!-- long hair with bow -->
+                <path d="M120 120 C110 90, 120 70, 160 70 C200 70, 240 90, 240 120 C248 160, 245 220, 220 270 C200 310, 160 330, 120 310 C96 295, 104 170, 120 120 Z" fill="#6fc7ff" stroke="#1f5ea8" stroke-width="4" />
+                <path d="M140 70 C134 62, 150 56, 170 62 C190 68, 210 78, 206 86" fill="#fff" opacity="0.06" />
+                <circle cx="140" cy="76" r="12" fill="#ffb6da" />
+                <path d="M132 66 C126 58, 134 52, 142 60" stroke="#c33" stroke-width="3" fill="none" />
+                <!-- head -->
+                <circle cx="180" cy="150" r="52" fill="#ffe7cf" stroke="#2b3a4a" stroke-width="5" />
+                <!-- eyes big with lashes -->
+                <ellipse cx="162" cy="150" rx="12" ry="14" fill="#fff" stroke="#2b3a4a" stroke-width="3" />
+                <ellipse cx="198" cy="150" rx="12" ry="14" fill="#fff" stroke="#2b3a4a" stroke-width="3" />
+                <circle cx="162" cy="152" r="6" fill="#2b3a4a" />
+                <circle cx="198" cy="152" r="6" fill="#2b3a4a" />
+                <path d="M152 138 C150 132, 158 128, 162 134" stroke="#2b3a4a" stroke-width="3" fill="none" />
+                <path d="M208 138 C210 132, 202 128, 198 134" stroke="#2b3a4a" stroke-width="3" fill="none" />
+                <!-- lashes -->
+                <path d="M150 137 L144 130" stroke="#2b3a4a" stroke-width="3" stroke-linecap="round" />
+                <path d="M154 134 L148 126" stroke="#2b3a4a" stroke-width="3" stroke-linecap="round" />
+                <path d="M210 137 L216 130" stroke="#2b3a4a" stroke-width="3" stroke-linecap="round" />
+                <path d="M206 134 L212 126" stroke="#2b3a4a" stroke-width="3" stroke-linecap="round" />
+                <!-- round glasses -->
+                <circle cx="162" cy="150" r="18" fill="none" stroke="#2b3a4a" stroke-width="5" />
+                <circle cx="198" cy="150" r="18" fill="none" stroke="#2b3a4a" stroke-width="5" />
+                <line x1="180" y1="150" x2="180" y2="150" stroke="#2b3a4a" stroke-width="4" />
+                <!-- blush -->
+                <circle cx="140" cy="168" r="8" fill="#ffb6c3" opacity="0.9" />
+                <circle cx="220" cy="168" r="8" fill="#ffb6c3" opacity="0.9" />
+                <!-- smile -->
+                <path d="M162 178 C174 190, 186 190, 198 178" stroke="#c86a43" stroke-width="4" fill="none" stroke-linecap="round" />
+                <!-- cute body with heart jersey -->
+                <path d="M130 210 C150 260, 210 260, 230 210 L230 300 C210 320, 150 320, 130 300 Z" fill="#fff" stroke="#2b3a4a" stroke-width="4" />
+                <rect x="150" y="230" width="60" height="40" rx="12" fill="#6fc7ff" />
+                <path d="M180 246 C174 254, 186 254, 180 246" fill="#fff" />
+                <path d="M170 240 C176 246, 184 246, 190 240" stroke="#fff" stroke-width="3" fill="none" />
+                <path d="M180 254 C176 260, 184 260, 180 254" fill="#ff6b9b" />
+                <!-- basketball in hand (toy-like) -->
+                <g transform="translate(250,320) scale(1.0)">
+                  <circle cx="0" cy="0" r="30" fill="#ff9b6b" stroke="#c75c34" stroke-width="4" />
+                  <path d="M-30 0 A30 30 0 0 0 30 0" stroke="#c75c34" stroke-width="3" fill="none" />
+                  <path d="M0 -30 L0 30" stroke="#c75c34" stroke-width="3" />
+                </g>
+                <!-- tiny snoopy badge -->
+                <g transform="translate(42,362) scale(0.9)">
+                  <path d="M10 8 C8 6, 6 6, 4 8 C2 10, 2 14, 6 18 C10 22, 18 22, 22 18 C26 14, 26 10, 24 8 C22 6, 18 6, 10 8 Z" fill="#fff" stroke="#2b3a4a" stroke-width="2" />
+                  <circle cx="8" cy="12" r="1.6" fill="#2b3a4a" />
+                </g>
+              </svg>
+            </div>
+            <div class="hero-badge" data-i18n="heroBadge">可愛籃球少女</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="section-header">
+          <span class="section-number">01</span>
+          <h2 data-i18n="aboutTitle">關於我</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p data-i18n="aboutIntro">我叫李芷涵，英文名 Joanna，生日 1 月 25 日。喜歡藍色、打籃球，也常聽 Taylor Swift 的音樂尋找靈感。曾因籃球受傷撕裂十字韌帶，但也因此更懂得探索生活與海洋般的自由節奏。</p>
+            <ul>
+              <li><strong data-i18n="award1Title">2024 年創意籃球場設計</strong><span data-i18n="award1Desc">打造藍色主題的社群互動展示空間</span></li>
+              <li><strong data-i18n="award2Title">Taylor Swift 音樂視覺企劃</strong><span data-i18n="award2Desc">融合情緒節奏與品牌視覺演出</span></li>
+              <li><strong data-i18n="award3Title">十字韌帶復健挑戰</strong><span data-i18n="award3Desc">從籃球場受傷到重新找回探索的動力</span></li>
+            </ul>
+          </div>
+          <div class="about-cards">
+            <div class="stat-card">
+              <p class="stat-number">8</p>
+              <p class="stat-label" data-i18n="yearsExperience">年設計經驗</p>
+            </div>
+            <div class="stat-card">
+              <p class="stat-number">26</p>
+              <p class="stat-label" data-i18n="projectsCompleted">個完成專案</p>
+            </div>
+            <div class="stat-card">
+              <p class="stat-number">14</p>
+              <p class="stat-label" data-i18n="brandsWorked">品牌合作</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section work" id="work">
+        <div class="section-header">
+          <span class="section-number">02</span>
+          <h2 data-i18n="projectTitle">事蹟與專案</h2>
+        </div>
+        <div class="work-grid">
+          <article class="work-card">
+            <div class="work-thumbnail"><img src="https://images.unsplash.com/photo-1534185878568-4c8e59fa9ff7?auto=format&fit=crop&w=1200&q=80" alt="海洋設計概念" /></div>
+            <h3 data-i18n="project1Title">智能產品發布體驗</h3>
+            <p data-i18n="project1Desc">為假想科技品牌設計沉浸式發表頁面，融合動態數據、交互模組與視覺排版。</p>
+          </article>
+          <article class="work-card">
+            <div class="work-thumbnail"><img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=1200&q=80" alt="籃球海洋風" /></div>
+            <h3 data-i18n="project2Title">時尚電商品牌重塑</h3>
+            <p data-i18n="project2Desc">打造全新品牌系統與商品展示頁，讓消費者感受高端簡潔的視覺節奏。</p>
+          </article>
+          <article class="work-card">
+            <div class="work-thumbnail"><img src="https://images.unsplash.com/photo-1513599673347-d95ba8f0303f?auto=format&fit=crop&w=1200&q=80" alt="音樂與海洋靈感" /></div>
+            <h3 data-i18n="project3Title">沉浸式展覽互動</h3>
+            <p data-i18n="project3Desc">設計虛擬展區導航與動態敘事，讓參觀者在手機與桌面間保持一致的體驗。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section gallery" id="gallery">
+        <div class="section-header">
+          <span class="section-number">03</span>
+          <h2>照片集</h2>
+        </div>
+        <div class="gallery-grid">
+          <article class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80" alt="海洋浪花" />
+            <div class="gallery-caption">海洋浪花與藍色靈感</div>
+          </article>
+          <article class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?auto=format&fit=crop&w=900&q=80" alt="籃球場光影" />
+            <div class="gallery-caption">籃球場上的光影節奏</div>
+          </article>
+          <article class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=900&q=80" alt="Snoopy 收藏" />
+            <div class="gallery-caption">Snoopy 收藏意象</div>
+          </article>
+          <article class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?auto=format&fit=crop&w=900&q=80" alt="城市探索" />
+            <div class="gallery-caption">探索城市與海洋交界</div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="section-header">
+          <span class="section-number">04</span>
+          <h2 data-i18n="contactTitle">聯絡我</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3 data-i18n="contactDetails">聯絡資料</h3>
+            <p><strong>Email:</strong> joanna.li0125@example.com</p>
+            <p><strong data-i18n="phoneLabel">手機:</strong> +886 912 345 678</p>
+            <p><strong data-i18n="locationLabel">位置:</strong> 台北市信義區</p>
+          </div>
+          <div class="contact-card social-card">
+            <h3 data-i18n="socialTitle">社群連結</h3>
+            <ul>
+              <li><a href="#" aria-label="Instagram">Instagram</a></li>
+              <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+              <li><a href="#" aria-label="Behance">Behance</a></li>
+              <li><a href="#" aria-label="Medium">Medium</a></li>
+            </ul>
+          </div>
+          <div class="contact-card bio-card">
+            <h3 data-i18n="personalBioTitle">個人簡介</h3>
+            <p data-i18n="personalBio">熱愛創造高階產品展示體驗，曾帶領跨國團隊完成 AI 智慧裝置、沉浸式展覽與品牌重塑計畫。除了設計外，我也喜歡遊歷城市、拍攝光影、以及研究未來互動介面。</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 李芷涵 Joanna. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>

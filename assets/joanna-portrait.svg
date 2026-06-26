@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200" role="img" aria-label="Joanna portrait - handdrawn style">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8fcff" />
+      <stop offset="100%" stop-color="#e6f4ff" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1200" rx="36" fill="url(#bg)" />
+
+  <!-- hair back -->
+  <path d="M220 220 C160 120, 160 80, 280 60 C420 40, 520 80, 560 140 C600 200, 620 320, 580 420 C540 520, 460 580, 360 620 C260 660, 210 560, 200 460 C190 380, 240 280, 220 220 Z"
+        fill="#7fc9ff" stroke="#16324a" stroke-width="8" stroke-linejoin="round" />
+
+  <!-- bangs / curtain -->
+  <path d="M270 170 C300 150, 340 140, 380 152 C420 166, 440 188, 460 210" fill="none" stroke="#16324a" stroke-width="6" stroke-linecap="round" />
+  <path d="M250 180 C260 160, 290 140, 320 146 C350 152, 370 170, 390 182" fill="#6fc7ff" stroke="#16324a" stroke-width="5" />
+
+  <!-- head -->
+  <ellipse cx="360" cy="300" rx="130" ry="158" fill="#ffecd6" stroke="#16324a" stroke-width="6" />
+
+  <!-- glasses -->
+  <g stroke="#16324a" stroke-width="8" fill="none">
+    <ellipse cx="320" cy="300" rx="46" ry="48" />
+    <ellipse cx="400" cy="300" rx="46" ry="48" />
+    <path d="M366 300 L374 300" stroke-linecap="round" stroke-width="6" />
+  </g>
+
+  <!-- eyes -->
+  <circle cx="320" cy="306" r="12" fill="#16324a" />
+  <circle cx="400" cy="306" r="12" fill="#16324a" />
+  <!-- lashes -->
+  <path d="M298 286 L288 276" stroke="#16324a" stroke-width="5" stroke-linecap="round" />
+  <path d="M302 292 L292 284" stroke="#16324a" stroke-width="4" stroke-linecap="round" />
+  <path d="M422 286 L432 276" stroke="#16324a" stroke-width="5" stroke-linecap="round" />
+  <path d="M418 292 L428 284" stroke="#16324a" stroke-width="4" stroke-linecap="round" />
+
+  <!-- blush -->
+  <ellipse cx="260" cy="344" rx="22" ry="14" fill="#ff97b4" opacity="0.9" />
+  <ellipse cx="460" cy="344" rx="22" ry="14" fill="#ff97b4" opacity="0.9" />
+
+  <!-- nose -->
+  <path d="M360 320 C356 330, 364 330, 360 320" fill="#f2c9af" />
+
+  <!-- smile -->
+  <path d="M320 360 C350 390, 370 392, 400 360" stroke="#b05f3f" stroke-width="6" fill="none" stroke-linecap="round" />
+
+  <!-- bow hair clip -->
+  <g transform="translate(240,200) scale(1)">
+    <path d="M0 0 C18 -12, 36 -12, 54 0 C36 20, 18 20, 0 0 Z" fill="#ff9acb" stroke="#9a2b5a" stroke-width="4" />
+    <circle cx="27" cy="6" r="6" fill="#ffd8e6" stroke="#9a2b5a" stroke-width="3" />
+  </g>
+
+  <!-- body / jersey -->
+  <path d="M260 420 C300 520, 420 520, 460 420 L460 640 C420 690, 320 720, 260 640 Z"
+        fill="#ffffff" stroke="#16324a" stroke-width="6" />
+  <rect x="300" y="460" width="120" height="80" rx="16" fill="#6fc7ff" stroke="#16324a" stroke-width="4" />
+  <path d="M360 520 C350 540, 370 540, 360 520" fill="#ff6b9b" />
+
+  <!-- small heart detail -->
+  <path d="M360 488 C354 474, 338 480, 346 494 C354 508, 372 508, 380 494 C388 480, 372 474, 366 488 Z" fill="#ff6b9b" />
+
+  <!-- right hand holding basketball -->
+  <g transform="translate(540,660) scale(1.05)">
+    <circle cx="0" cy="0" r="58" fill="#ff9b6b" stroke="#b24f2f" stroke-width="6" />
+    <path d="M-58 0 A58 58 0 0 0 58 0" stroke="#b24f2f" stroke-width="4" fill="none" />
+    <path d="M0 -58 L0 58" stroke="#b24f2f" stroke-width="4" />
+    <path d="M-42 -42 L42 42" stroke="#b24f2f" stroke-width="4" />
+    <path d="M-42 42 L42 -42" stroke="#b24f2f" stroke-width="4" />
+  </g>
+
+  <!-- left sleeve hint -->
+  <path d="M240 480 C260 500, 300 512, 320 500" stroke="#16324a" stroke-width="6" fill="none" stroke-linecap="round" />
+
+  <!-- subtle hand-drawn strokes for texture -->
+  <path d="M120 880 C200 780, 340 760, 480 820" stroke="#ffffff" stroke-opacity="0.06" stroke-width="18" stroke-linecap="round" fill="none" />
+
+</svg>
